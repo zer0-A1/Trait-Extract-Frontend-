@@ -1,5 +1,5 @@
-import ImageCarousel from "./ImageCarousel";
-import Button from "./button";
+import ImageCarousel from "../ImageCarousel";
+import Button from "../button";
 
 export default function Hero() {
   const carouseImage = [
@@ -21,7 +21,9 @@ export default function Hero() {
               Let&apos;s Start with What Matters to You...
             </p>
           </div>
-          <p className="text-2xl font-semibold mt-5">What Brings You Here Today?</p>
+          <p className="text-2xl font-semibold mt-5">
+            What Brings You Here Today?
+          </p>
           <div className="flex flex-wrap gap-x-2 gap-y-4 mt-6">
             <Button>Understand Myself Better</Button>
             <Button>Understand people around me</Button>
